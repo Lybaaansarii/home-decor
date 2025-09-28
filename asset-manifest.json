@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/home-decor/static/css/main.81dd4d2a.css",
+    "main.js": "/home-decor/static/js/main.e75a3908.js",
+    "static/js/453.4180e573.chunk.js": "/home-decor/static/js/453.4180e573.chunk.js",
+    "index.html": "/home-decor/index.html",
+    "main.81dd4d2a.css.map": "/home-decor/static/css/main.81dd4d2a.css.map",
+    "main.e75a3908.js.map": "/home-decor/static/js/main.e75a3908.js.map",
+    "453.4180e573.chunk.js.map": "/home-decor/static/js/453.4180e573.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.81dd4d2a.css",
+    "static/js/main.e75a3908.js"
+  ]
+}
